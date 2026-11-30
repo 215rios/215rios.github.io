@@ -1,0 +1,32 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Icy Purple Header Gradient */
+.page-header {
+  background-color: #6c5ce7;
+  background-image: linear-gradient(120deg, #a29bfe, #5f27cd);
+  color: #ffffff;
+}
+
+/* Subdued icy tint for page background & crisp purple headings/links */
+body {
+  background-color: #f8f7ff;
+  color: #2d3436;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4 {
+  color: #4834d4;
+}
+
+a {
+  color: #6c5ce7;
+}
+
+a:hover {
+  color: #341f97;
+}
