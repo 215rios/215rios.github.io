@@ -1,6 +1,6 @@
-title: My Website
-description: Portfolio and projects of Your Name
-remote_theme: pages-themes/slate
+title: Geospatial Portfolio
+description: Projects by Isabella Rios
+remote_theme: pages-themes/cayman
 
 # Enable GitHub Pages plugin
 plugins:
