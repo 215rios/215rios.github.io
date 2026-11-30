@@ -22,4 +22,4 @@ My academic focus centers on environmental science and remote sensing—especial
 
 ---
 
-Use the navigation buttons above—or jump straight to **[Projects](projects)**—to explore more maps, code, and coursework.
+Use the navigation buttons above or jump straight to **[Projects](projects)** to explore more maps, code, and coursework.
