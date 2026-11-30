@@ -27,6 +27,61 @@ a {
   color: #6c5ce7;
 }
 
+/* Top Navigation Pill Buttons */
+.nav-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.nav-pills a {
+  display: inline-block;
+  background-color: #efecff;
+  color: #4834d4;
+  border: 1px solid #dcd6f7;
+  padding: 0.45rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.nav-pills a:hover {
+  background-color: #6c5ce7;
+  color: #ffffff;
+  border-color: #6c5ce7;
+}
+
+/* Frosted Icy Purple Project Cards */
+.project-card {
+  background: #ffffff;
+  border: 1px solid #dcd6f7;
+  border-left: 5px solid #6c5ce7;
+  border-radius: 8px;
+  padding: 1.1rem 1.4rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 4px 12px rgba(108, 92, 231, 0.08);
+}
+
+.project-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+  color: #4834d4;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #efecff;
+  color: #5f27cd;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 12px;
+  margin-right: 0.4rem;
+  margin-top: 0.4rem;
+}
+
 a:hover {
   color: #341f97;
 }
