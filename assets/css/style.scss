@@ -186,6 +186,25 @@ a:hover {
   margin-bottom: 1.5rem;
 }
 
+/* Clean Footer & Mobile Responsiveness */
+.site-footer {
+  border-top: 1px solid #dcd6f7;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  font-size: 0.85rem;
+  color: #636e72;
+}
+
+@media screen and (max-width: 600px) {
+  .map-header {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .map-showcase {
+    padding: 1.2rem;
+  }
+}
+
 .map-grid-2 .map-frame {
   margin-bottom: 0;
 }
