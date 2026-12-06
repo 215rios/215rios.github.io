@@ -177,3 +177,15 @@ a:hover {
   padding-top: 0.9rem;
   border-top: 1px solid #efecff;
 }
+
+/* Side-by-Side Dual Map Grid (Lab 4) */
+.map-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.map-grid-2 .map-frame {
+  margin-bottom: 0;
+}
