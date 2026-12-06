@@ -103,3 +103,53 @@ A curated showcase of spatial modeling, environmental risk mapping, and cartogra
     </div>
   </div>
 </div>
+
+<div class="map-showcase">
+  <div class="map-header">
+    <span class="map-number">03</span>
+    <div>
+      <h2>Site Suitability Analysis for Healthy Food Retail in Philadelphia</h2>
+      <p class="map-subtitle">Boolean Vector Overlay, Transit Equity & Parcel Evaluation • ArcGIS Pro</p>
+    </div>
+  </div>
+
+  <div class="map-grid-2">
+    <div class="map-frame">
+      <a href="/assets/images/philly-food-methodology.jpg" target="_blank" title="Click to view full resolution">
+        <img src="/assets/images/philly-food-methodology.jpg" alt="Map illustrating spatial methodology and buffer overlays for healthy food retail in Philadelphia">
+      </a>
+      <p class="map-caption">Methodology & Input Overlays • Click to enlarge</p>
+    </div>
+
+    <div class="map-frame">
+      <a href="/assets/images/philly-food-suitability.jpg" target="_blank" title="Click to view full resolution">
+        <img src="/assets/images/philly-food-suitability.jpg" alt="Map showing recommended candidate site for healthy food retail within Philadelphia Empowerment Zone">
+      </a>
+      <p class="map-caption">Recommended Site (9,568,000 sq. ft.) • Click to enlarge</p>
+    </div>
+  </div>
+
+  <div class="map-details">
+    <h3>The Story & Spatial Problem</h3>
+    <p>
+      Expanding access to fresh, affordable groceries in underserved urban neighborhoods requires balancing transit accessibility, targeted economic incentives, and local market saturation. To identify the optimal site for a new healthy food retail store in Philadelphia, I built a multi-criteria vector suitability model requiring candidate zones to lie inside a designated Philadelphia Empowerment Zone, fall within 2,000 feet of a SEPTA Subway or Regional Rail station, and remain at least 1,200 feet away from existing Healthy Corner Stores and Farmers Markets. By combining dissolved transit buffers via <code>Union</code>, intersecting them with Empowerment Zone boundaries, and applying <code>Erase</code> to remove saturated retail zones, I isolated all qualifying candidate areas. Splitting multipart polygons into standalone parcels and calculating contiguous square footage pinpointed a prime <strong>9,568,000 sq. ft.</strong> recommended development zone in North Philadelphia. This workflow gives city planners and community developers a replicable, data-driven blueprint for equitable commercial investment.
+    </p>
+
+    <h3>GIS Tools & Skills Used</h3>
+    <ul class="skills-list">
+      <li><strong>Coordinate System Projection:</strong> Projected transit, retail, census tract, and Empowerment Zone datasets into <code>NAD 1983 StatePlane Pennsylvania South FIPS 3702 (US Feet)</code> for exact foot-based buffering.</li>
+      <li><strong>Proximity Buffering & <code>Union</code>:</strong> Created dissolved 2,000-foot transit buffers around SEPTA Subway and Regional Rail stations and 1,200-foot exclusion buffers around existing healthy food outlets.</li>
+      <li><strong>Boolean Vector Overlays (<code>Intersect</code> & <code>Erase</code>):</strong> Intersected transit zones with Philadelphia Empowerment Zones to define inclusive areas, then subtracted existing retail buffers using <code>Erase</code>.</li>
+      <li><strong><code>Multipart to Singlepart</code> & Geometry Calculation:</strong> Separated multi-polygon outputs into individual candidate parcels and calculated contiguous area in square feet to rank top sites.</li>
+      <li><strong>Two-Stage Cartographic Storytelling:</strong> Paired a citywide methodology map showing all spatial criteria with a zoomed-in site suitability map highlighting the recommended parcel.</li>
+    </ul>
+
+    <div class="tag-row">
+      <span class="tag">ArcGIS Pro</span>
+      <span class="tag">Site Suitability</span>
+      <span class="tag">Vector Overlay (Intersect / Erase)</span>
+      <span class="tag">Transit Equity</span>
+      <span class="tag">Philadelphia GIS</span>
+    </div>
+  </div>
+</div>
